@@ -150,6 +150,18 @@ Bounds should come from the problem, not arbitrary guesses. Examples:
 
 Use `long` when sums, products, coordinate spans, or candidate times can exceed `int`. The midpoint also needs to use the same wide type.
 
+### Continuous (`double`) answer search: `eps` and limits
+
+When the answer can be a real number (not only an integer), discrete updates like `low = mid + 1` and `high = mid - 1` skip valid fractional values, while keeping `high = mid` and `low = mid` with `while (low <= high)` would loop indefinitely.
+
+- **Precision threshold (`eps`):** `1e-6` is Java scientific notation for $1 \times 10^{-6}$ (`0.000001`); `1e-7` (`0.0000001`) adds one extra decimal digit of rounding margin. Stop with `while (high - low > eps)`, which halves the interval in `O(log((high - low) / eps))` steps (~50 steps for range `10^8` and `eps = 1e-7`).
+- **Limits and return value:** Maintain `low` infeasible and `high` feasible, updating `high = mid` when feasible and `low = mid` otherwise. Because the true answer $d^*$ stays in $(\text{low}, \text{high}]$, `high` is guaranteed feasible and within `eps` of $d^*$ at exit.
+- **Fractional lower bound:** Do not start `low` at `1` if new placements can shrink gaps below `1`; start at `0.0` when `0` is the natural geometric minimum.
+
+### Example: Minimize Max Distance to Gas Station
+
+Search the maximum adjacent gap over `[0.0, maxInitialGap]`. Initializing `high = 0.0` before taking the max gap safely handles single-station inputs, and `maxInitialGap` is feasible with `0` extra stations. For a candidate gap `d`, an interval of length `L > d` needs `ceil(L / d)` pieces, which takes `ceil(L / d) - 1` interior stations. Using `floor(L / d)` overcounts exact multiples by `1` (for `L = 1.0` and `d = 0.5`, two `0.5` pieces need `1` interior station, not `2`). Check `needed > stationsToAdd` before subtracting to avoid `int` clamping when `L / d` is large. See the [LeetCode 774 / GfG implementation](../MinimizeMaxDistanceToGasStation.java).
+
 ## Integer square root: largest feasible candidate
 
 For `Sqrt(x)`, the candidate answer is an integer root `r`. The predicate `r * r <= x` changes once as `r` increases: smaller candidates are feasible, larger ones are too large. We want the **largest feasible** root, so when a midpoint works, save it and continue searching right.

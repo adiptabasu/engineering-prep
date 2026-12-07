@@ -10,7 +10,7 @@ This directory contains the DSA learning progression, implementations, revision 
 | 02 — Linked Lists | Complete | 15 / 15 |
 | 03 — Stack & Queue | Complete for current problem set | 30 problems recorded |
 | 04 — Binary Search | Complete for current problem set | 26 problems recorded |
-| 05 — Trees | Planned | — |
+| 05 — Trees | Planned (up next) | — |
 | 06 — Heap / Priority Queue | Planned | — |
 | 07 — Graphs | Planned | — |
 | 08 — Backtracking | Planned | — |

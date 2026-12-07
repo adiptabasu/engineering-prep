@@ -49,7 +49,7 @@ Handle strict predecessor/successor boundaries, incomplete trailing groups, and 
 | 14 | Reverse Nodes in k-Group | Verify a complete group, reverse, then reconnect | [View](./ReverseNodesInKGroup.java) |
 | 15 | Copy List with Random Pointer | Hash map or interleaving copies; preserve node identity | [View](./CopyListWithRandomPointer.java) |
 
-Use [`../LeetCode.md`](../LeetCode.md) for the canonical problem links and [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for the topic commit log.
+Use [`../PROBLEMS.md`](../PROBLEMS.md) for the canonical problem links and [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for the topic commit log.
 
 ## Reasoning Checklist
 

@@ -182,4 +182,4 @@ Before opening an existing implementation:
 
 All 24 implementations live directly in this folder.
 
-Use [`../LeetCode.md`](../LeetCode.md) for the canonical problem links and [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for the topic learning log.
+Use [`../PROBLEMS.md`](../PROBLEMS.md) for the canonical problem links and [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for the topic learning log.

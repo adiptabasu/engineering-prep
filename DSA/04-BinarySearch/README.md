@@ -77,4 +77,4 @@ Extend binary search to cross-array partition cuts and 2D matrix geometry.
 4. After checking `mid`, are you saving a qualifying candidate or excluding `mid` properly?
 5. What does the exit state mean when no exact match is found (or when `low` and `high` converge)?
 
-Use [`../LeetCode.md`](../LeetCode.md) for the central problem index, [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for dated attempt history, and the [notes index](notes/README.md) for topic explanations.
+Use [`../PROBLEMS.md`](../PROBLEMS.md) for the central problem index, [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for dated attempt history, and the [notes index](notes/README.md) for topic explanations.

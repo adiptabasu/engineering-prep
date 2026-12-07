@@ -16,7 +16,7 @@ Keep `.java` files thorough so the learner can understand each solution at a gla
 - Put the problem number and URL near the top of the file.
 - Include a clear problem summary, approach, key insight or invariant, why the approach works, time and space complexity, and relevant pitfalls or edge cases.
 - Add comments explaining non-obvious reasoning; avoid narrating trivial lines.
-- Keep the change focused on this solution and its topic journal. Do not modify unrelated solutions or manually update `README.md`, `DSA/README.md`, `DSA/LeetCode.md`, or `<topic>/README.md` per problem.
+- Keep the change focused on this solution and its topic journal. Do not modify unrelated solutions or manually update `README.md`, `DSA/README.md`, `DSA/PROBLEMS.md`, or `<topic>/README.md` per problem.
 - Skip creating a separate `notes/*.md` file for a single problem unless the learner asks for one or it covers a reusable cross-problem pattern.
 - **Save tokens on review:** Once the learner asks to save, write the `.java` file and topic journal entry directly to disk and reply with a **≤5-line summary** so the learner can review the diff in their editor instead of printing the full file in chat first.
 

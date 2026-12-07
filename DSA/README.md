@@ -44,7 +44,7 @@ During first attempts, the pattern is not revealed unless needed. The goal is to
 - [03 — Stack & Queue](03-StackQueue/README.md) ([notes](03-StackQueue/notes/README.md), [journal](03-StackQueue/LEARNING-JOURNAL.md))
 - [04 — Binary Search](04-BinarySearch/README.md) ([notes](04-BinarySearch/notes/README.md), [journal](04-BinarySearch/LEARNING-JOURNAL.md))
 - [Design (`DSN-Design/`)](DSN-Design/LEARNING-JOURNAL.md)
-- [Central LeetCode Problem Index](LeetCode.md)
+- [Central Problem Index (LeetCode & GFG)](PROBLEMS.md)
 
 Detailed problem histories and live progress live in each topic's `LEARNING-JOURNAL.md` and [`../LEARNING-HOME.md`](../LEARNING-HOME.md) rather than being duplicated here.
 

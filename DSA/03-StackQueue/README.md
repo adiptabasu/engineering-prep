@@ -96,4 +96,4 @@ Before coding, answer:
 
 The problem set is recorded; continued practice should focus on deriving the invariant from a fresh prompt and explaining it without relying on a saved implementation. In particular, revisit duplicate tie ownership in contribution counting and distinguish fixed-size window expiry from shrinking a variable-size window.
 
-Use [`../LeetCode.md`](../LeetCode.md) for canonical problem links, [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for session notes, and the [notes index](notes/README.md) for topic explanations.
+Use [`../PROBLEMS.md`](../PROBLEMS.md) for canonical problem links, [LEARNING-JOURNAL.md](./LEARNING-JOURNAL.md) for session notes, and the [notes index](notes/README.md) for topic explanations.

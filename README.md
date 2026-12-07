@@ -41,7 +41,7 @@ The numbered DSA roadmap is tracked separately from design problems: **03 — St
 
 Topic revision guides are available in [`DSA/01-Arrays/README.md`](DSA/01-Arrays/README.md), [`DSA/02-LinkedLists/README.md`](DSA/02-LinkedLists/README.md), [`DSA/03-StackQueue/README.md`](DSA/03-StackQueue/README.md), and [`DSA/04-BinarySearch/README.md`](DSA/04-BinarySearch/README.md). Topic notes are indexed from each section's notes folder, including [Binary Search notes](DSA/04-BinarySearch/notes/README.md).
 
-All completed LeetCode problem links are collected in [`DSA/LeetCode.md`](DSA/LeetCode.md).
+All completed LeetCode and GeeksforGeeks problem links are collected in [`DSA/PROBLEMS.md`](DSA/PROBLEMS.md).
 
 ---
 
@@ -228,7 +228,7 @@ Additional technologies will be added as they become relevant to the learning pr
 
 ## 📈 Progress
 
-Progress and next steps are tracked in [`LEARNING-HOME.md`](LEARNING-HOME.md) and each topic's `LEARNING-JOURNAL.md` (not duplicated here). See [`DSA/README.md`](DSA/README.md) for the DSA topic roadmap, topic revision guides (`DSA/<topic>/README.md`), and [`DSA/LeetCode.md`](DSA/LeetCode.md) for the problem links.
+Progress and next steps are tracked in [`LEARNING-HOME.md`](LEARNING-HOME.md) and each topic's `LEARNING-JOURNAL.md` (not duplicated here). See [`DSA/README.md`](DSA/README.md) for the DSA topic roadmap, topic revision guides (`DSA/<topic>/README.md`), and [`DSA/PROBLEMS.md`](DSA/PROBLEMS.md) for the problem links.
 
 ---
 
@@ -236,7 +236,7 @@ Progress and next steps are tracked in [`LEARNING-HOME.md`](LEARNING-HOME.md) an
 
 For problems originating from external platforms, the implementation includes a reference link near the beginning of the source file.
 
-A central index of completed LeetCode problems is also maintained in [`DSA/LeetCode.md`](DSA/LeetCode.md).
+A central index of completed LeetCode and GeeksforGeeks problems is also maintained in [`DSA/PROBLEMS.md`](DSA/PROBLEMS.md).
 
 This keeps the repository useful as a long-term reference while making it easy to revisit the original problem and its constraints.
 

@@ -1,6 +1,6 @@
 # 04 — Binary Search
 
-**Status: In progress — 24 problems recorded**
+**Status: In progress — 26 problems recorded**
 
 This section starts with binary search over a sorted 1D array, moves through rotated and structural 1D variants, extends into binary search on an answer space (integer and `double`), and finishes with two-array partitions and 2D matrices.
 
@@ -61,6 +61,8 @@ Extend binary search to cross-array partition cuts and 2D matrix geometry.
 | 22 | Row with max 1s (GeeksforGeeks) | Lower-bound binary search per sorted row (`row.length - firstOne`) with strict `<` tie-breaking | [View](./RowWithMax1s.java) |
 | 23 | Search a 2D Matrix | Flatten globally sorted `m x n` matrix into `[0, m * n - 1]` via `mid / cols` and `mid % cols` | [View](./SearchA2DMatrix.java) |
 | 24 | Search a 2D Matrix II | Top-right staircase walk eliminating one row or column per step when rows overlap | [View](./SearchA2DMatrixII.java) |
+| 25 | Find a Peak Element II | Binary-search columns via column maximum and horizontal neighbor checks (`mid +/- 1`) | [View](./FindPeakElementII.java) |
+| 26 | Median in a row-wise sorted Matrix (GeeksforGeeks) | Binary-search `[minVal, maxVal]` counting elements `<= mid` via per-row upper bound | [View](./MedianInARowWiseSortedMatrix.java) |
 
 ## Reference Helpers (Not Counted as Separate Problems)
 

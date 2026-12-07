@@ -40,7 +40,7 @@ Detailed DSA progress and section-level notes are maintained in [`DSA/README.md`
 
 The numbered DSA roadmap is tracked separately from design problems: **03 — Stack & Queue** and **04 — Binary Search** are complete for their current problem sets, and **05 — Trees** is up next. `DSA/DSN-Design/` holds design problems such as LRU Cache.
 
-Topic revision guides are available in [`DSA/01-Arrays/README.md`](DSA/01-Arrays/README.md), [`DSA/02-LinkedLists/README.md`](DSA/02-LinkedLists/README.md), [`DSA/03-StackQueue/README.md`](DSA/03-StackQueue/README.md), [`DSA/04-BinarySearch/README.md`](DSA/04-BinarySearch/README.md), and [`DSA/05-Trees/README.md`](DSA/05-Trees/README.md). Topic notes are indexed from each section's notes folder, including [Binary Search notes](DSA/04-BinarySearch/notes/README.md).
+Topic revision guides are available in [`DSA/01-Arrays/README.md`](DSA/01-Arrays/README.md), [`DSA/02-LinkedLists/README.md`](DSA/02-LinkedLists/README.md), [`DSA/03-StackQueue/README.md`](DSA/03-StackQueue/README.md), [`DSA/04-BinarySearch/README.md`](DSA/04-BinarySearch/README.md), and [`DSA/05-Trees/README.md`](DSA/05-Trees/README.md). Topic notes are indexed from each section's notes folder, including [Binary Search notes](DSA/04-BinarySearch/notes/README.md) and [Trees notes](DSA/05-Trees/notes/README.md).
 
 All completed LeetCode and GeeksforGeeks problem links are collected in [`DSA/PROBLEMS.md`](DSA/PROBLEMS.md).
 

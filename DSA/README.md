@@ -20,7 +20,7 @@ This directory contains the DSA learning progression, implementations, revision 
 
 ## Learning Method
 
-Work through one topic and one pattern at a time, at a pace that fits the available time. Use the topic README for the problem list and revision guide, and its notes index for language-neutral explanations. Current notes are available for [Arrays & Hashing](01-Arrays/notes/README.md), [Linked Lists](02-LinkedLists/notes/README.md), [Stack & Queue](03-StackQueue/notes/README.md), and [Binary Search](04-BinarySearch/notes/README.md).
+Work through one topic and one pattern at a time, at a pace that fits the available time. Use the topic README for the problem list and revision guide, and its notes index for language-neutral explanations. Current notes are available for [Arrays & Hashing](01-Arrays/notes/README.md), [Linked Lists](02-LinkedLists/notes/README.md), [Stack & Queue](03-StackQueue/notes/README.md), [Binary Search](04-BinarySearch/notes/README.md), and [Trees](05-Trees/notes/README.md).
 
 For a new pattern, first try to explain the relevant idea from memory. Read the theory notes when you need to clarify the model or invariant, then attempt a representative problem without opening its solution. Ask for hints or simpler examples if stuck; after solving, explain why the approach works and its complexity. Revisit the pattern until several representative problems can be solved and explained independently before moving on.
 
@@ -43,7 +43,7 @@ During first attempts, the pattern is not revealed unless needed. The goal is to
 - [02 — Linked Lists](02-LinkedLists/README.md) ([notes](02-LinkedLists/notes/README.md), [journal](02-LinkedLists/LEARNING-JOURNAL.md))
 - [03 — Stack & Queue](03-StackQueue/README.md) ([notes](03-StackQueue/notes/README.md), [journal](03-StackQueue/LEARNING-JOURNAL.md))
 - [04 — Binary Search](04-BinarySearch/README.md) ([notes](04-BinarySearch/notes/README.md), [journal](04-BinarySearch/LEARNING-JOURNAL.md))
-- [05 — Trees](05-Trees/README.md) ([journal](05-Trees/LEARNING-JOURNAL.md))
+- [05 — Trees](05-Trees/README.md) ([notes](05-Trees/notes/README.md), [journal](05-Trees/LEARNING-JOURNAL.md))
 - [Design (`DSN-Design/`)](DSN-Design/LEARNING-JOURNAL.md)
 - [Central Problem Index (LeetCode & GFG)](PROBLEMS.md)
 

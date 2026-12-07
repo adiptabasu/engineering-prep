@@ -4,6 +4,8 @@
 
 This section covers Binary Trees, Binary Search Trees (BSTs), Self-Balancing Trees (AVL rotations), and Tree DP through progressive problems. Attempt each problem from its prompt before opening a video or editorial, and explain your recursive/iterative invariant, base case, and complexity after solving.
 
+Concept guides and worked dry runs live in the [Trees notes](notes/README.md).
+
 ## Primary Study Resources
 
 - **Theory & Fundamentals:** [Tree By Jenny](https://www.youtube.com/playlist?list=PLAuemBFSZV1oE256PESc8ku8MX3xMQYJF) (`Jenny 5.1–5.15`: tree types, array representation, traversal dry runs, Pre+Post construction, BST ops, and AVL rotations/insertion/deletion)

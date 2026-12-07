@@ -10,7 +10,7 @@ This directory contains the DSA learning progression, implementations, revision 
 | 02 — Linked Lists | Complete | 15 / 15 |
 | 03 — Stack & Queue | Complete for current problem set | 30 problems recorded |
 | 04 — Binary Search | Complete for current problem set | 26 problems recorded |
-| 05 — Trees | Planned (up next) | — |
+| 05 — Trees | In progress (study plan ready) | 0 problems recorded |
 | 06 — Heap / Priority Queue | Planned | — |
 | 07 — Graphs | Planned | — |
 | 08 — Backtracking | Planned | — |
@@ -43,6 +43,7 @@ During first attempts, the pattern is not revealed unless needed. The goal is to
 - [02 — Linked Lists](02-LinkedLists/README.md) ([notes](02-LinkedLists/notes/README.md), [journal](02-LinkedLists/LEARNING-JOURNAL.md))
 - [03 — Stack & Queue](03-StackQueue/README.md) ([notes](03-StackQueue/notes/README.md), [journal](03-StackQueue/LEARNING-JOURNAL.md))
 - [04 — Binary Search](04-BinarySearch/README.md) ([notes](04-BinarySearch/notes/README.md), [journal](04-BinarySearch/LEARNING-JOURNAL.md))
+- [05 — Trees](05-Trees/README.md) ([journal](05-Trees/LEARNING-JOURNAL.md))
 - [Design (`DSN-Design/`)](DSN-Design/LEARNING-JOURNAL.md)
 - [Central Problem Index (LeetCode & GFG)](PROBLEMS.md)
 

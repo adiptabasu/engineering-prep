@@ -8,4 +8,5 @@ Detailed learning notes and problem implementation histories are organized by to
 | Linked Lists | [DSA/02-LinkedLists/LEARNING-JOURNAL.md](DSA/02-LinkedLists/LEARNING-JOURNAL.md) |
 | Stack & Queue | [DSA/03-StackQueue/LEARNING-JOURNAL.md](DSA/03-StackQueue/LEARNING-JOURNAL.md) |
 | Binary Search | [DSA/04-BinarySearch/LEARNING-JOURNAL.md](DSA/04-BinarySearch/LEARNING-JOURNAL.md) |
+| Trees | [DSA/05-Trees/LEARNING-JOURNAL.md](DSA/05-Trees/LEARNING-JOURNAL.md) |
 | Design problems | [DSA/DSN-Design/LEARNING-JOURNAL.md](DSA/DSN-Design/LEARNING-JOURNAL.md) |

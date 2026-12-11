@@ -73,6 +73,9 @@ public class BinaryTreePostorderTraversal {
         }
     }
 
+    /**
+     * Approach 1: Recursive DFS (O(n) time, O(H) call-stack space).
+     */
     public List<Integer> postorderTraversal(TreeNode root) {
         List<Integer> postOrder = new ArrayList<>();
         postorderTraversalRecursive(root, postOrder);
@@ -89,6 +92,10 @@ public class BinaryTreePostorderTraversal {
         postOrder.add(node.val);
     }
 
+    /**
+     * Approach 2: Iterative 2-stack DFS (O(n) time, O(n) space).
+     * Builds Root -> Right -> Left and reverses it by popping `resultStack`.
+     */
     public List<Integer> postorderTraversalIterativeTwoStack(TreeNode root) {
         List<Integer> postOrder = new ArrayList<>();
         if (root == null) {
@@ -120,6 +127,10 @@ public class BinaryTreePostorderTraversal {
         return postOrder;
     }
 
+    /**
+     * Approach 3: Iterative 1-stack DFS using `temp` right-spine climbing
+     * (O(n) time, O(H) space).
+     */
     public List<Integer> postorderTraversalIterativeOneStack(TreeNode root) {
         List<Integer> postOrder = new ArrayList<>();
         if (root == null) {
@@ -152,6 +163,11 @@ public class BinaryTreePostorderTraversal {
         return postOrder;
     }
 
+    /**
+     * Approach 4: Cleaner 1-stack alternative to `postorderTraversalIterativeOneStack`
+     * (O(n) time, O(H) space). Avoids the nested right-spine `while` loop by tracking
+     * `prev` (the most recently visited node) to detect when `top.right` is done.
+     */
     public List<Integer> postorderTraversalOneStackPrev(TreeNode root) {
         List<Integer> postOrder = new ArrayList<>();
         Deque<TreeNode> stack = new ArrayDeque<>();

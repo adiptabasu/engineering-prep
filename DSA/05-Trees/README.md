@@ -1,6 +1,6 @@
 # 05 — Trees
 
-**Status: In progress — 0 problems recorded (Study plan ready)**
+**Status: In progress — 5 problems recorded (plus 1 multi-traversal helper; Stage 1 core complete, Morris $O(1)$ deferred to Stage 4)**
 
 This section covers Binary Trees, Binary Search Trees (BSTs), Self-Balancing Trees (AVL rotations), and Tree DP through progressive problems. Attempt each problem from its prompt before opening a video or editorial, and explain your recursive/iterative invariant, base case, and complexity after solving.
 
@@ -22,11 +22,11 @@ Learn tree terminology, types (Full, Complete, Perfect, Balanced, Degenerate), l
 
 | # | Problem | Source | Focus / Pattern | Status |
 |---:|---|---|---|---|
-| 1 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | `Jenny 5.5–5.6` / `Striver L5, L9` | Recursive DFS, then 1-stack iterative preorder | Pending |
-| 2 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | `Jenny 5.5–5.6` / `Striver L6, L10, L37` | Recursive DFS, 1-stack iterative, then Morris $O(1)$ threaded inorder | Pending |
-| 3 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | `Jenny 5.5–5.6` / `Striver L7, L11–L12` | Recursive DFS, 2-stack, and 1-stack postorder | Pending |
-| 4 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | `Striver L8` | Queue-based BFS level by level (plus all-3-in-1 traversal `L13`) | Pending |
-| 5 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Classic warm-up | Swap left/right subtrees via DFS or BFS | Pending |
+| 1 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | `Jenny 5.5–5.6` / `Striver L5, L9` | Recursive DFS, then 1-stack iterative preorder | Done ([View](./BinaryTreePreorderTraversal.java)) |
+| 2 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | `Jenny 5.5–5.6` / `Striver L6, L10, L37` | Recursive DFS, 1-stack iterative, then Morris $O(1)$ threaded inorder | Done (recursive & 1-stack: [View](./BinaryTreeInorderTraversal.java); Morris deferred to Stage 4 `L37`) |
+| 3 | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | `Jenny 5.5–5.6` / `Striver L7, L11–L12` | Recursive DFS, 2-stack, and 1-stack postorder | Done ([View](./BinaryTreePostorderTraversal.java)) |
+| 4 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | `Striver L8` | Queue-based BFS level by level (plus all-3-in-1 traversal `L13`) | Done ([View](./BinaryTreeLevelOrderTraversal.java); 3-in-1: [View](./AllThreeTraversalsInOnePass.java)) |
+| 5 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | Classic warm-up | Swap left/right subtrees via DFS or BFS | Done ([View](./InvertBinaryTree.java)) |
 
 ### Stage 2 — Structural Recursion (`Striver L14–L18, L25`)
 Practice postorder/bottom-up return values, carrying global bests vs. subtree heights, and dual-tree recursion.
@@ -54,7 +54,7 @@ Track level parity, horizontal distance `(row, col)` coordinates, and first/last
 | 18 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) & [Left View of Binary Tree](https://practice.geeksforgeeks.org/problems/left-view-of-binary-tree/1) | `Striver L24` | First node visited at each `level` (DFS or BFS) | Pending |
 
 ### Stage 4 — Paths, Ancestors, Distance & Tree Construction (`Jenny 5.4, 5.7–5.9`, `Striver L26–L38`)
-Master backtracking on root-to-node paths, LCA, parent-pointer graph conversion, array-index numbering, and rebuilding/serializing trees.
+Master backtracking on root-to-node paths, LCA, parent-pointer graph conversion, array-index numbering, and rebuilding/serializing trees. *(Note: revisit Morris $O(1)$ Inorder/Preorder traversal (`Striver L37`) right before #31 Flatten Binary Tree to Linked List (`Striver L38`).)*
 
 | # | Problem | Source | Focus / Pattern | Status |
 |---:|---|---|---|---|

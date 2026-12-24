@@ -1,6 +1,6 @@
 # 05 — Trees
 
-**Status: In progress — 5 problems recorded (plus 1 multi-traversal helper; Stage 1 core complete, Morris $O(1)$ deferred to Stage 4)**
+**Status: In progress — 12 problems recorded (plus 1 multi-traversal helper; Stage 1 core & Stage 2 complete, Morris $O(1)$ deferred to Stage 4)**
 
 This section covers Binary Trees, Binary Search Trees (BSTs), Self-Balancing Trees (AVL rotations), and Tree DP through progressive problems. Attempt each problem from its prompt before opening a video or editorial, and explain your recursive/iterative invariant, base case, and complexity after solving.
 
@@ -33,13 +33,13 @@ Practice postorder/bottom-up return values, carrying global bests vs. subtree he
 
 | # | Problem | Source | Focus / Pattern | Status |
 |---:|---|---|---|---|
-| 6 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | `Striver L14` | `1 + max(left, right)` recursive height (and BFS depth) | Pending |
-| 7 | [Same Tree](https://leetcode.com/problems/same-tree/) | `Striver L18` | Structural + value comparison across two roots | Pending |
-| 8 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | `Striver L15` | Return `-1` early when imbalanced for $O(n)$ bottom-up check | Pending |
-| 9 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | `Striver L16` | Track `leftHeight + rightHeight` while returning height | Pending |
-| 10 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | `Striver L17` | Clamp negative subtree contributions to `0` | Pending |
-| 11 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | `Striver L25` | Mirror recursion comparing `(left.left, right.right)` and `(left.right, right.left)` | Pending |
-| 12 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Classic extension | Combine traversal with `Same Tree` check | Pending |
+| 6 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | `Striver L14` | `1 + max(left, right)` recursive height (and BFS depth) | Done ([View](./MaximumDepthOfBinaryTree.java)) |
+| 7 | [Same Tree](https://leetcode.com/problems/same-tree/) | `Striver L18` | Structural + value comparison across two roots | Done ([View](./SameTree.java)) |
+| 8 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | `Striver L15` | Return `-1` early when imbalanced for $O(n)$ bottom-up check | Done ([View](./BalancedBinaryTree.java)) |
+| 9 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | `Striver L16` | Track `leftHeight + rightHeight` while returning height | Done ([View](./DiameterOfBinaryTree.java)) |
+| 10 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | `Striver L17` | Clamp negative subtree contributions to `0` | Done ([View](./BinaryTreeMaximumPathSum.java)) |
+| 11 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | `Striver L25` | Mirror recursion comparing `(left.left, right.right)` and `(left.right, right.left)` | Done ([View](./SymmetricTree.java)) |
+| 12 | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/) | Classic extension | Combine traversal with `Same Tree` check | Done ([View](./SubtreeOfAnotherTree.java)) |
 
 ### Stage 3 — Views, Boundary & Coordinate Traversals (`Striver L19–L24`)
 Track level parity, horizontal distance `(row, col)` coordinates, and first/last visibility per column or level.

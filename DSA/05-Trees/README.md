@@ -1,6 +1,6 @@
 # 05 — Trees
 
-**Status: In progress — 12 problems recorded (plus 1 multi-traversal helper; Stage 1 core & Stage 2 complete, Morris $O(1)$ deferred to Stage 4)**
+**Status: In progress — 19 problem files recorded across #1–#18 (plus 1 multi-traversal helper; Stage 1 core, Stage 2 & Stage 3 complete, Morris $O(1)$ deferred to Stage 4)**
 
 This section covers Binary Trees, Binary Search Trees (BSTs), Self-Balancing Trees (AVL rotations), and Tree DP through progressive problems. Attempt each problem from its prompt before opening a video or editorial, and explain your recursive/iterative invariant, base case, and complexity after solving.
 
@@ -46,12 +46,12 @@ Track level parity, horizontal distance `(row, col)` coordinates, and first/last
 
 | # | Problem | Source | Focus / Pattern | Status |
 |---:|---|---|---|---|
-| 13 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | `Striver L19` | BFS with alternating insertion direction | Pending |
-| 14 | [Boundary Traversal of binary tree](https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1) | `Striver L20` | Left boundary (non-leaf) + leaves + reversed right boundary | Pending |
-| 15 | [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | `Striver L21` | Map `(col, row)` with sorted tie-breaking | Pending |
-| 16 | [Top View of Binary Tree](https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1) | `Striver L22` | BFS + first node seen per horizontal distance `col` | Pending |
-| 17 | [Bottom View of Binary Tree](https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1) | `Striver L23` | BFS + overwrite latest node per horizontal distance `col` | Pending |
-| 18 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) & [Left View of Binary Tree](https://practice.geeksforgeeks.org/problems/left-view-of-binary-tree/1) | `Striver L24` | First node visited at each `level` (DFS or BFS) | Pending |
+| 13 | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | `Striver L19` | BFS with alternating insertion direction | Done ([View](./BinaryTreeZigzagLevelOrderTraversal.java)) |
+| 14 | [Boundary Traversal of binary tree](https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1) | `Striver L20` | Left boundary (non-leaf) + leaves + reversed right boundary | Done ([View](./BoundaryTraversalOfBinaryTree.java)) |
+| 15 | [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | `Striver L21` | Map `(col, row)` with sorted tie-breaking | Done ([View](./VerticalOrderTraversalOfABinaryTree.java)) |
+| 16 | [Top View of Binary Tree](https://practice.geeksforgeeks.org/problems/top-view-of-binary-tree/1) | `Striver L22` | BFS + first node seen per horizontal distance `col` | Done ([View](./TopViewOfBinaryTree.java)) |
+| 17 | [Bottom View of Binary Tree](https://practice.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1) | `Striver L23` | BFS + overwrite latest node per horizontal distance `col` | Done ([View](./BottomViewOfBinaryTree.java)) |
+| 18 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) & [Left View of Binary Tree](https://practice.geeksforgeeks.org/problems/left-view-of-binary-tree/1) | `Striver L24` | First node visited at each `level` (DFS or BFS) | Done (Right: [View](./BinaryTreeRightSideView.java); Left: [View](./LeftViewOfBinaryTree.java)) |
 
 ### Stage 4 — Paths, Ancestors, Distance & Tree Construction (`Jenny 5.4, 5.7–5.9`, `Striver L26–L38`)
 Master backtracking on root-to-node paths, LCA, parent-pointer graph conversion, array-index numbering, and rebuilding/serializing trees. *(Note: revisit Morris $O(1)$ Inorder/Preorder traversal (`Striver L37`) right before #31 Flatten Binary Tree to Linked List (`Striver L38`).)*
